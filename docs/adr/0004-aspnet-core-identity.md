@@ -8,7 +8,7 @@ so it needs authentication. A full external identity provider is more than this 
 
 ## Decision
 Use **ASP.NET Core Identity** with the built-in Identity API endpoints
-(`MapIdentityApi`, .NET 8), storing users in the same SQL Server database through EF Core.
+(`MapIdentityApi`, introduced in .NET 8), storing users in the same SQL Server database through EF Core.
 Each account, category and transaction belongs to a user. No roles, no external logins.
 
 ## Consequences

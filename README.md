@@ -1,4 +1,4 @@
-# Budget Manager
+# Spending Tracker
 
 <!-- CI badge goes here once the workflow exists (M0 exercise). -->
 
@@ -13,8 +13,8 @@ summarising a month. It's a portfolio and learning project. **It uses fake data 
 
 | Area | Choice |
 | --- | --- |
-| API | ASP.NET Core 8 Web API, Swagger/OpenAPI |
-| Data | EF Core 8, SQL Server 2022 (local Docker container) |
+| API | ASP.NET Core 11 Web API, Swagger/OpenAPI |
+| Data | EF Core 11, SQL Server 2022 (local Docker container) |
 | Auth | ASP.NET Core Identity (single user, simple) |
 | Front end | React + TypeScript (Vite), Vitest *(from M4)* |
 | Tests | xUnit, WebApplicationFactory, Playwright *(one E2E, M5)* |
@@ -25,7 +25,7 @@ Why these? See the [architecture decision records](docs/adr/).
 
 ## Getting started (Windows)
 
-Prerequisites: [.NET 8 SDK](https://dotnet.microsoft.com/download/dotnet/8.0),
+Prerequisites: [.NET 11 SDK](https://dotnet.microsoft.com/download/dotnet/11.0),
 [Docker Desktop](https://www.docker.com/products/docker-desktop/), Git. Node 20+ is needed from M4.
 
 ```powershell
@@ -41,19 +41,19 @@ dotnet build
 dotnet test
 
 # 3. Run the API, then open http://localhost:5151/swagger
-dotnet run --project src/BudgetManager.Api --launch-profile http
+dotnet run --project src/SpendingTracker.Api --launch-profile http
 ```
 
 ## Solution layout
 
 ```
 src/
-  BudgetManager.Api/             ASP.NET Core Web API (controllers, DI wiring, Swagger)
-  BudgetManager.Domain/          Entities and budget rules. No framework dependencies.
-  BudgetManager.Infrastructure/  EF Core, SQL Server, external services (AI provider)
+  SpendingTracker.Api/             ASP.NET Core Web API (controllers, DI wiring, Swagger)
+  SpendingTracker.Domain/          Entities and budget rules. No framework dependencies.
+  SpendingTracker.Infrastructure/  EF Core, SQL Server, external services (AI provider)
 tests/
-  BudgetManager.UnitTests/         xUnit tests for Domain
-  BudgetManager.IntegrationTests/  WebApplicationFactory tests for the API
+  SpendingTracker.UnitTests/         xUnit tests for Domain
+  SpendingTracker.IntegrationTests/  WebApplicationFactory tests for the API
 docs/
   adr/          Architecture decision records
   milestones/   Per-milestone notes and exercises
@@ -64,9 +64,9 @@ Domain references nothing.
 
 ```mermaid
 flowchart LR
-    UI["React app (M4)"] -->|HTTP / JSON| API[BudgetManager.Api]
-    API --> INFRA[BudgetManager.Infrastructure]
-    API --> DOMAIN[BudgetManager.Domain]
+    UI["React app (M4)"] -->|HTTP / JSON| API[SpendingTracker.Api]
+    API --> INFRA[SpendingTracker.Infrastructure]
+    API --> DOMAIN[SpendingTracker.Domain]
     INFRA --> DOMAIN
     INFRA --> DB[(SQL Server)]
     INFRA -.->|optional| LLM[LLM provider]

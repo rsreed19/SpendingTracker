@@ -1,7 +1,0 @@
-<Project Sdk="Microsoft.NET.Sdk">
-
-  <ItemGroup>
-    <ProjectReference Include="..\BudgetManager.Domain\BudgetManager.Domain.csproj" />
-  </ItemGroup>
-
-</Project>

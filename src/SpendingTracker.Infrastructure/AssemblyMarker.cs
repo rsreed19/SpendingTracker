@@ -1,4 +1,4 @@
-namespace BudgetManager.Infrastructure;
+namespace SpendingTracker.Infrastructure;
 
 /// <summary>
 /// Placeholder so the project compiles. The EF Core DbContext, migrations and the

@@ -1,29 +1,26 @@
 ﻿
 Microsoft Visual Studio Solution File, Format Version 12.00
-# Visual Studio Version 17
-VisualStudioVersion = 17.0.31903.59
+# Visual Studio Version 18
+VisualStudioVersion = 18.10.12224.181 stable
 MinimumVisualStudioVersion = 10.0.40219.1
 Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "src", "src", "{C0DBF6B2-71BE-40A6-B294-E95E77389748}"
 EndProject
-Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "BudgetManager.Api", "src\BudgetManager.Api\BudgetManager.Api.csproj", "{EF67AA87-6D58-4EBD-A79C-787663DD9EF4}"
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "SpendingTracker.Api", "src\SpendingTracker.Api\SpendingTracker.Api.csproj", "{EF67AA87-6D58-4EBD-A79C-787663DD9EF4}"
 EndProject
-Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "BudgetManager.Domain", "src\BudgetManager.Domain\BudgetManager.Domain.csproj", "{6A315479-A0A8-4E57-AAA1-FA95EAB44011}"
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "SpendingTracker.Domain", "src\SpendingTracker.Domain\SpendingTracker.Domain.csproj", "{6A315479-A0A8-4E57-AAA1-FA95EAB44011}"
 EndProject
-Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "BudgetManager.Infrastructure", "src\BudgetManager.Infrastructure\BudgetManager.Infrastructure.csproj", "{D3D68F97-A147-45D0-8C96-452E445750D8}"
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "SpendingTracker.Infrastructure", "src\SpendingTracker.Infrastructure\SpendingTracker.Infrastructure.csproj", "{D3D68F97-A147-45D0-8C96-452E445750D8}"
 EndProject
 Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "tests", "tests", "{1573BB17-5792-4375-8510-39C13C629E6E}"
 EndProject
-Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "BudgetManager.IntegrationTests", "tests\BudgetManager.IntegrationTests\BudgetManager.IntegrationTests.csproj", "{5B39E7FC-7E84-4F92-8AA8-0DD2FC0F3C57}"
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "SpendingTracker.IntegrationTests", "tests\SpendingTracker.IntegrationTests\SpendingTracker.IntegrationTests.csproj", "{5B39E7FC-7E84-4F92-8AA8-0DD2FC0F3C57}"
 EndProject
-Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "BudgetManager.UnitTests", "tests\BudgetManager.UnitTests\BudgetManager.UnitTests.csproj", "{541BE237-0896-4998-92F7-A9EA26FED6F8}"
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "SpendingTracker.UnitTests", "tests\SpendingTracker.UnitTests\SpendingTracker.UnitTests.csproj", "{541BE237-0896-4998-92F7-A9EA26FED6F8}"
 EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
 		Debug|Any CPU = Debug|Any CPU
 		Release|Any CPU = Release|Any CPU
-	EndGlobalSection
-	GlobalSection(SolutionProperties) = preSolution
-		HideSolutionNode = FALSE
 	EndGlobalSection
 	GlobalSection(ProjectConfigurationPlatforms) = postSolution
 		{EF67AA87-6D58-4EBD-A79C-787663DD9EF4}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
@@ -46,6 +43,9 @@ Global
 		{541BE237-0896-4998-92F7-A9EA26FED6F8}.Debug|Any CPU.Build.0 = Debug|Any CPU
 		{541BE237-0896-4998-92F7-A9EA26FED6F8}.Release|Any CPU.ActiveCfg = Release|Any CPU
 		{541BE237-0896-4998-92F7-A9EA26FED6F8}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
 	EndGlobalSection
 	GlobalSection(NestedProjects) = preSolution
 		{EF67AA87-6D58-4EBD-A79C-787663DD9EF4} = {C0DBF6B2-71BE-40A6-B294-E95E77389748}

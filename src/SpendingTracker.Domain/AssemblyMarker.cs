@@ -1,4 +1,4 @@
-namespace BudgetManager.Domain;
+namespace SpendingTracker.Domain;
 
 /// <summary>
 /// Placeholder so the project compiles. Entities and budget rules arrive in M1.
