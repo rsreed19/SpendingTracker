@@ -17,7 +17,7 @@ summarising a month. It's a portfolio and learning project. **It uses fake data 
 | Data | EF Core 11, SQL Server 2022 (local Docker container) |
 | Auth | ASP.NET Core Identity (single user, simple) |
 | Front end | React + TypeScript (Vite), Vitest *(from M4)* |
-| Tests | xUnit, WebApplicationFactory, Playwright *(one E2E, M5)* |
+| Tests | MSTest, WebApplicationFactory, Playwright *(one E2E, M5)* |
 | CI | GitHub Actions |
 | AI | `IAiService` interface, Claude as the first implementation *(M6, optional)* |
 
@@ -52,7 +52,7 @@ src/
   SpendingTracker.Domain/          Entities and budget rules. No framework dependencies.
   SpendingTracker.Infrastructure/  EF Core, SQL Server, external services (AI provider)
 tests/
-  SpendingTracker.UnitTests/         xUnit tests for Domain
+  SpendingTracker.UnitTests/         MSTest tests for Domain
   SpendingTracker.IntegrationTests/  WebApplicationFactory tests for the API
 docs/
   adr/          Architecture decision records

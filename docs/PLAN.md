@@ -6,7 +6,7 @@ If a milestone grows past a few hours, cut it down to a simpler version.
 | # | Milestone | Who writes the key parts |
 | --- | --- | --- |
 | M0 | Solution skeleton, docker-compose for SQL Server, CI workflow, branch protection, README stub, ADRs, LEARNING.md | Mentor: boilerplate. **Rob: GitHub Actions workflow, branch protection.** |
-| M1 | Domain entities + budget "remaining / over budget" logic, xUnit tests (TDD) | **Rob** |
+| M1 | Domain entities + budget "remaining / over budget" logic, MSTest tests (TDD) | **Rob** |
 | M2 | EF Core + migrations, CRUD API, Swagger, ASP.NET Core Identity, integration tests (WebApplicationFactory + Testcontainers) | **Rob** writes endpoints; mentor reviews |
 | M3 | CSV import: parse, validate, dedupe | **Rob** |
 | M4 | React + TypeScript shell (Vite), typed API client from OpenAPI, CRUD screens, Vitest, ESLint in CI | Mentor scaffolds; **Rob** builds components |
@@ -24,3 +24,4 @@ Every milestone ends with three check questions in `docs/milestones/`.
 - AI: provider-neutral `IAiService` interface, Claude first ([ADR 0005](adr/0005-ai-behind-an-interface.md)).
 - Auth: simple ASP.NET Core Identity ([ADR 0004](adr/0004-aspnet-core-identity.md)).
 - Dev machine: Windows with Docker Desktop.
+- Tests: MSTest instead of xUnit (Rob's choice, 2026-11-28).

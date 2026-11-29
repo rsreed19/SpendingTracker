@@ -4,16 +4,25 @@ using Microsoft.AspNetCore.Mvc.Testing;
 
 namespace SpendingTracker.IntegrationTests;
 
-public class HealthEndpointTests(WebApplicationFactory<Program> factory)
-    : IClassFixture<WebApplicationFactory<Program>>
+[TestClass]
+public sealed class HealthEndpointTests
 {
-    [Fact]
+    // One in-memory test server shared by every test in this class.
+    private static WebApplicationFactory<Program> s_factory = null!;
+
+    [ClassInitialize]
+    public static void ClassInitialize(TestContext _) => s_factory = new WebApplicationFactory<Program>();
+
+    [ClassCleanup]
+    public static void ClassCleanup() => s_factory.Dispose();
+
+    [TestMethod]
     public async Task Health_ReturnsOk()
     {
-        var client = factory.CreateClient();
+        using var client = s_factory.CreateClient();
 
-        var response = await client.GetAsync("/health");
+        using var response = await client.GetAsync(new Uri("/health", UriKind.Relative));
 
-        Assert.Equal(HttpStatusCode.OK, response.StatusCode);
+        Assert.AreEqual(HttpStatusCode.OK, response.StatusCode);
     }
 }

@@ -2,11 +2,12 @@ namespace SpendingTracker.UnitTests;
 
 // Placeholder so CI has a unit test to run. Delete it when you add the first real
 // domain test in M1.
-public class SmokeTests
+[TestClass]
+public sealed class SmokeTests
 {
-    [Fact]
+    [TestMethod]
     public void DomainAssembly_Loads()
     {
-        Assert.Equal("SpendingTracker.Domain", typeof(SpendingTracker.Domain.AssemblyMarker).Assembly.GetName().Name);
+        Assert.AreEqual("SpendingTracker.Domain", typeof(SpendingTracker.Domain.AssemblyMarker).Assembly.GetName().Name);
     }
 }
